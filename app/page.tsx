@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 const NOTION_WELCOME_URL = "https://app.notion.com/p/After-Series-3b04218a459b803aa35df0d75fab1732?source=copy_link";
 
 export default function Home() {
@@ -18,6 +20,11 @@ export default function Home() {
           <p>After Series의 운영 방식과 작은 연구 커뮤니티로서의 생각을 노션에서 읽어보세요.</p>
           <a className="notion-link" href={NOTION_WELCOME_URL} target="_blank" rel="noreferrer">Welcome page 열기 <span aria-hidden="true">↗</span></a>
         </div>
+      </section>
+      <section className="home-directory" aria-label="Community directory">
+        <div className="directory-intro"><p className="section-label">Explore</p><h2>지금 이어지는<br />이야기들.</h2><p>공개된 아이디어와 다가오는 모임을 한곳에서 확인해보세요.</p></div>
+        <div className="directory-links"><Link href="/ideas"><span>01</span><div><strong>Ideas &amp; Projects</strong><p>연구와 프로젝트 아이디어</p></div><i aria-hidden="true">→</i></Link><Link href="/meetings"><span>02</span><div><strong>Meetings</strong><p>예정된 모임과 지난 기록</p></div><i aria-hidden="true">→</i></Link></div>
+        <p className="refresh-note">Ideas와 Meetings는 매일 오전 9:10(한국 시간)에 Notion의 최신 내용으로 업데이트됩니다.</p>
       </section>
     </main>
   );
