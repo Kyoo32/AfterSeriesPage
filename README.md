@@ -2,7 +2,7 @@
 
 After the class, beyond the series.
 
-A small public site for the After Series research community. Notion is the CMS; this site reads content at build time and publishes static pages.
+석사 과정에서 시계열을 함께 공부한 사람들의 커뮤니티 페이지입니다. Notion is the CMS; this site reads content at build time and publishes static pages.
 
 ## Pages
 
